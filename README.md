@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `moat` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # moat
 
 **An SSRF guard that proves — in CI — it blocks every inward target and allows public ones.**
